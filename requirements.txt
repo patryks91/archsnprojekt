@@ -1,0 +1,6 @@
+pandas>=2.2,<3
+psycopg[binary]>=3.2,<4
+rdkit>=2024.9,<2027
+python-dotenv>=1.0,<2
+notebook>=7,<8
+nbclient>=0.10,<1
